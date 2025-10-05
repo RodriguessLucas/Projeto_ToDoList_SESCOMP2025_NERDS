@@ -72,6 +72,9 @@ O fluxo de dados da aplicação segue a arquitetura **MVC**, utilizando a camada
 
 #### 🧪 Como Testar a API
 Você pode testar a API usando ferramentas como o **Postman** ou o **Insomnia**.
+    
+
+[Json do POSTMAN com endpoints](./src/main/resources/templates/TODOLIST%20NERDS.postman_collection.json)
 
 1.  **Acessar o Console do H2**: Com a aplicação em execução, acesse o console do banco de dados H2 pelo navegador para visualizar os dados.
     * **URL**: `http://localhost:8080/h2-console`

@@ -1,0 +1,129 @@
+{
+	"info": {
+		"_postman_id": "16d22876-7d68-45a3-9015-9568f1c2b076",
+		"name": "TODOLIST NERDS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44602478",
+		"_collection_link": "https://texte3.postman.co/workspace/texte-Workspace~6bbba044-dd79-4524-8cef-83dc75ca3c31/collection/44602478-16d22876-7d68-45a3-9015-9568f1c2b076?action=share&source=collection_link&creator=44602478"
+	},
+	"item": [
+		{
+			"name": "carregar todas as tarefas",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "carregar tarefa por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/tarefa/{id}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"tarefa",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Salvar Tarefa",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"descricao\": \"Estudar\",\n    \"data\": \"04/10/2025\",\n    \"status\": \"A_FAZER\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/salvar",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"salvar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Atualizar Tarefa",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"descricao\": \"AAAA\",\n    \"data\": \"04/10/2025\",\n    \"status\": \"CONCLUIDA\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/atualizar/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"atualizar",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Deletar Tarefa",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"descricao\": \"AAAA\",\n    \"data\": \"04/10/2025\",\n    \"status\": \"CONCLUIDA\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/deletar/{id}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"deletar",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
